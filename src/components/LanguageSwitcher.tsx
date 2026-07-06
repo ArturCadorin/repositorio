@@ -10,36 +10,26 @@ export function LanguageSwitcher() {
   const pathname = usePathname();
   const [isPending, startTransition] = useTransition();
 
-  function switchLocale(newLocale: "pt" | "en") {
-    startTransition(() => {
-      router.replace(pathname, { locale: newLocale });
-    });
+  function switchLocale(next: "pt" | "en") {
+    startTransition(() => router.replace(pathname, { locale: next }));
   }
 
   return (
-    <div className="flex items-center gap-1 rounded-full border border-white/10 bg-white/5 p-1">
-      <button
-        onClick={() => switchLocale("pt")}
-        disabled={isPending}
-        className={`rounded-full px-3 py-1 text-sm font-medium transition-all ${
-          locale === "pt"
-            ? "bg-primary-500 text-white shadow-lg shadow-primary-500/25"
-            : "text-gray-400 hover:text-white"
-        }`}
-      >
-        PT
-      </button>
-      <button
-        onClick={() => switchLocale("en")}
-        disabled={isPending}
-        className={`rounded-full px-3 py-1 text-sm font-medium transition-all ${
-          locale === "en"
-            ? "bg-primary-500 text-white shadow-lg shadow-primary-500/25"
-            : "text-gray-400 hover:text-white"
-        }`}
-      >
-        EN
-      </button>
+    <div className="flex items-center gap-0.5 rounded-full border border-white/10 bg-white/5 p-1">
+      {(["pt", "en"] as const).map((l) => (
+        <button
+          key={l}
+          onClick={() => switchLocale(l)}
+          disabled={isPending}
+          className={`rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-wider transition-all ${
+            locale === l
+              ? "bg-gradient-to-r from-primary-500 to-accent-500 text-white shadow shadow-primary-500/30"
+              : "text-gray-400 hover:text-white"
+          }`}
+        >
+          {l}
+        </button>
+      ))}
     </div>
   );
 }
