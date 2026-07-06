@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Artur Cadorin — Portfólio Pessoal
 
-## Getting Started
+Portfólio de Artur Cadorin, Desenvolvedor Full Stack e Consultor de Inteligência Artificial.
 
-First, run the development server:
+**Site:** [arturcadorin.github.io/portifolio-pessoal](https://arturcadorin.github.io/portifolio-pessoal/)
+
+## Stack
+
+- [Next.js 16](https://nextjs.org/) — framework React com App Router e static export
+- [TypeScript](https://www.typescriptlang.org/) — tipagem estática
+- [Tailwind CSS v4](https://tailwindcss.com/) — estilização utilitária
+- [Framer Motion](https://www.framer.com/motion/) — animações
+- [next-intl](https://next-intl-docs.vercel.app/) — internacionalização PT/EN
+
+## Desenvolvimento local
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Acesse [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Adicionar projetos
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Edite o arquivo [`src/data/projects.ts`](src/data/projects.ts) e adicione um novo objeto ao array:
 
-## Learn More
+```ts
+{
+  slug: "nome-do-projeto",
+  image: "/projects/nome-do-projeto.png",
+  tags: ["Next.js", "Python"],
+  liveUrl: "https://...",
+  repoUrl: "https://github.com/...",
+  title: { pt: "Título PT", en: "Title EN" },
+  description: { pt: "Descrição...", en: "Description..." },
+}
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O deploy é automático via GitHub Actions a cada push na branch `main`. O site é publicado no branch `gh-pages`.
