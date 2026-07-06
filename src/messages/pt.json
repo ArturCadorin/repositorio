@@ -1,0 +1,42 @@
+{
+  "nav": {
+    "about": "Sobre",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "name": "Artur Cadorin",
+    "role": "Desenvolvedor Full Stack & Consultor de I.A.",
+    "description": "Transformo ideias em soluções digitais inteligentes. Especializado em desenvolvimento de software e consultoria em Inteligência Artificial para empresas que querem inovar.",
+    "cta_contact": "Fale Comigo",
+    "cta_projects": "Ver Projetos"
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "description": "Sou um desenvolvedor Full Stack e consultor especializado em Inteligência Artificial. Minha missão é ajudar empresas e empreendedores a alavancar seus negócios através da tecnologia, criando soluções sob medida que combinam desenvolvimento de software moderno com o poder da I.A.",
+    "services_title": "O que eu faço",
+    "service_dev_title": "Desenvolvimento Web",
+    "service_dev_desc": "Aplicações web modernas e responsivas com as melhores tecnologias do mercado.",
+    "service_ai_title": "Consultoria em I.A.",
+    "service_ai_desc": "Integração de soluções de Inteligência Artificial para otimizar processos e aumentar a produtividade.",
+    "service_auto_title": "Automação Inteligente",
+    "service_auto_desc": "Automação de fluxos de trabalho com agentes de I.A. e ferramentas personalizadas.",
+    "tech_title": "Tecnologias"
+  },
+  "projects": {
+    "title": "Projetos & Softwares",
+    "subtitle": "Alguns dos projetos que desenvolvi recentemente.",
+    "view": "Ver Projeto",
+    "code": "Código Fonte"
+  },
+  "contact": {
+    "title": "Fale Comigo",
+    "description": "Tem um projeto em mente ou precisa de consultoria? Entre em contato e vamos conversar sobre como posso ajudar.",
+    "cta": "Enviar Email",
+    "or": "ou encontre-me em"
+  },
+  "footer": {
+    "rights": "Todos os direitos reservados."
+  }
+}

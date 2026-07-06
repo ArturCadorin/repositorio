@@ -1,0 +1,42 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Artur Cadorin",
+    "role": "Full Stack Developer & A.I. Consultant",
+    "description": "I turn ideas into intelligent digital solutions. Specialized in software development and Artificial Intelligence consulting for businesses looking to innovate.",
+    "cta_contact": "Get in Touch",
+    "cta_projects": "View Projects"
+  },
+  "about": {
+    "title": "About Me",
+    "description": "I'm a Full Stack developer and consultant specialized in Artificial Intelligence. My mission is to help companies and entrepreneurs leverage their businesses through technology, creating tailored solutions that combine modern software development with the power of A.I.",
+    "services_title": "What I Do",
+    "service_dev_title": "Web Development",
+    "service_dev_desc": "Modern and responsive web applications built with the best technologies available.",
+    "service_ai_title": "A.I. Consulting",
+    "service_ai_desc": "Integration of Artificial Intelligence solutions to optimize processes and boost productivity.",
+    "service_auto_title": "Intelligent Automation",
+    "service_auto_desc": "Workflow automation with A.I. agents and custom-built tools.",
+    "tech_title": "Technologies"
+  },
+  "projects": {
+    "title": "Projects & Software",
+    "subtitle": "Some of the projects I've recently developed.",
+    "view": "View Project",
+    "code": "Source Code"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "description": "Have a project in mind or need consulting? Reach out and let's talk about how I can help.",
+    "cta": "Send Email",
+    "or": "or find me on"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
